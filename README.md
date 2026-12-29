@@ -8,7 +8,7 @@ Aplikasi web interaktif untuk mengelompokkan (*clustering*) pelanggan mall ke da
 
 ## 🔗 Tautan Penting
 
-- **Aplikasi Streamlit (Live):** [Ganti dengan link `https://<nama-app>.streamlit.app`]
+- **Aplikasi Streamlit (Live):** https://mdaffafadillah-segmentasi-pelanggan-mall-app-xabtsc.streamlit.app/
 - **Notebook Kaggle (Public):** https://www.kaggle.com/code/dvostt/segmentasi-pelanggan-mall-dengan-clustering
 - **Dataset (Kaggle):** https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python
 
@@ -155,6 +155,6 @@ Setelah berhasil dijalankan, browser akan terbuka otomatis di `http://localhost:
 
 ## 👤 Identitas Pembuat
 
-- **Nama:** [Nama Anda]
-- **NIM:** [NIM Anda]
-- **Mata Kuliah / Tugas:** [Nama Mata Kuliah] — Tugas 2 (Clustering & Deployment)
+- **Nama:** MUHAMMAD DAFFA FADILLAH
+- **NIM:** 2410010114
+- **Mata Kuliah / Tugas:** BIG DATA — Tugas 2 (Clustering & Deployment)
