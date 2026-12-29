@@ -1,0 +1,12 @@
+{
+  "training_versions": {
+    "python": "3.13.16",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3"
+  },
+  "features": [
+    "Annual_Income",
+    "Spending_Score"
+  ]
+}
